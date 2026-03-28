@@ -10,7 +10,6 @@ ________________________________________________________________________________
 ## Notivet
 
 Technologies: React, TypeScript, Next.js API Routes, Prisma ORM, PostgreSQL
-Dates: July 2025
 
 - Built a cross-platform application connecting pharmaceutical companies with veterinarians to deliver real-time drug intelligence.
 - Developed a real-time drug information platform providing dosing guidance and species-specific treatment data.
@@ -21,7 +20,6 @@ ________________________________________________________________________________
 ## FilmFinder
 
 Technologies: Python, Requests, OMDB API, Google Gemini API, Streamlit
-Dates: September 2025
 
 - Built a web application enabling users to search and explore detailed media information using external APIs and AI tools.
 - Integrated the OMDB API to fetch real-time data including plot, cast, ratings, runtime, and poster images.
@@ -32,7 +30,6 @@ ________________________________________________________________________________
 ## MednCare
 
 Technologies: Python, ReactJS, Google Gemini API, JavaScript, CSS, Chart.js
-Dates: November 2025
 
 - Designed a healthcare web application for managing prescriptions, reminders, and health records with an analytics dashboard.
 - Implemented a medication timer and reminder system featuring live countdowns, audio alerts, browser notifications, and background monitoring.
